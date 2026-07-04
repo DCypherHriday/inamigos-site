@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#EAF4FB"/>
+  <circle cx="140" cy="110" r="80" fill="#DCEBF7"/>
+  <ellipse cx="400" cy="530" rx="330" ry="40" fill="#D6E9F5"/>
+  <rect x="230" y="230" width="340" height="230" rx="10" fill="#1D6FA5"/>
+  <rect x="250" y="250" width="300" height="150" rx="4" fill="#EAF6FF"/>
+  <rect x="270" y="270" width="130" height="10" rx="4" fill="#1D6FA5"/>
+  <rect x="270" y="292" width="180" height="8" rx="4" fill="#8FC1E5"/>
+  <rect x="270" y="310" width="150" height="8" rx="4" fill="#8FC1E5"/>
+  <circle cx="470" cy="340" r="28" fill="#2E8E58"/>
+  <path d="M460 340 l7 8 l14 -16" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="380" y="460" width="40" height="16" rx="4" fill="#155380"/>
+  <g transform="translate(190,150)">
+    <path d="M0 40 L110 0 L220 40 L110 80 Z" fill="#F4A83A"/>
+    <path d="M40 55 V95 Q110 120 180 95 V55" fill="none" stroke="#F4A83A" stroke-width="6"/>
+    <line x1="220" y1="40" x2="220" y2="95" stroke="#7A5216" stroke-width="4"/>
+    <circle cx="220" cy="100" r="6" fill="#7A5216"/>
+  </g>
+  <g transform="translate(560,300)">
+    <circle cx="0" cy="0" r="34" fill="#F3C79A"/>
+    <path d="M-34 8 Q 0 55 34 8 V 50 Q 0 90 -34 50 Z" fill="#2E8E58"/>
+    <rect x="-45" y="70" width="90" height="60" rx="8" fill="#2E8E58"/>
+  </g>
+  <g transform="translate(120,320)">
+    <circle cx="0" cy="0" r="30" fill="#E8B48C"/>
+    <path d="M-30 6 Q 0 48 30 6 V 44 Q 0 78 -30 44 Z" fill="#1D6FA5"/>
+    <rect x="-40" y="60" width="80" height="55" rx="8" fill="#1D6FA5"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" fill="#155380" font-weight="600">Learning opens every door</text>
+</svg>
